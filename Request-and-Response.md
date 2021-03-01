@@ -1,4 +1,4 @@
-# HERE Your API for request and response
+POST: [Add result test device](develop.srcblog.ru/rating-service/test-device/result/add)
 ### Request:
 ```json
 [
