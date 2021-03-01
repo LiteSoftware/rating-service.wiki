@@ -41,3 +41,6 @@ X-Device-Model: G2 \
 ]
 ```
 ### Response:
+
+
+# ADD GET RATING LIST WITH CURRENT MODEL
