@@ -3,7 +3,7 @@ POST: https://develop.srcblog.ru/rating-service/test-device/result/add
 ### Request:
 **Headers:**\
 X-Device-Brand: 10.or\
-X-Device-Model: G2 \
+X-Device-Model: G2
 
 **Body:**
 ```json
