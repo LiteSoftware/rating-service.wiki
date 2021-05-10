@@ -14,7 +14,7 @@ X-Device-Model: G2
       {
         "stepId": "ID0",
         "startTime": "LONG",
-        "endTime": "LONG",
+        "endTime": "LONG"
       },
       {
         "stepId": "ID1",
@@ -29,7 +29,7 @@ X-Device-Model: G2
       {
         "stepId": "ID0",
         "startTime": "LONG",
-        "endTime": "LONG",
+        "endTime": "LONG"
       },
       {
         "stepId": "ID1",
